@@ -1,0 +1,16 @@
+# Runtime output
+logs/*
+backup/*
+reports/*
+
+# Keep folder structure
+!logs/.gitkeep
+!backup/.gitkeep
+!reports/.gitkeep
+
+# Editor / OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
